@@ -1,0 +1,54 @@
+======================================================================
+RAPPORT — source : synthetic
+======================================================================
+
+[1] Stratégie de référence (suivi de tendance multi-horizons, paramètres fixes)
+  Rendement annuel                                  6.40 %
+  Volatilité                                        9.97 %
+  Sharpe                                            0.67
+  Baisse max                                      -16.59 %
+  Plus longue période sous le sommet (jours)         713
+  Mois positifs                                    54.15 %
+  Pire mois                                        -6.71 %
+  Années                                           23.85
+  Frais de transaction (par an)                     1.08 %
+  Financement / swaps (par an)                      0.96 %
+  Rotation annuelle (x capital)                     79.2
+
+[2] Contrôle du surapprentissage
+  Nombre de variantes testées                         36
+  Sharpe max atteignable par hasard (estim.)        0.48
+  Deflated Sharpe : P(vrai Sharpe > 0)              83.1 %
+  -> au-dessous de 95 %, le résultat n'est pas statistiquement établi.
+
+[3] Comparaison hors échantillon (même période, à partir de 2006-01-02)
+  Référence fixe :
+  Rendement annuel                                  6.63 %
+  Volatilité                                       10.00 %
+  Sharpe                                            0.69
+  Baisse max                                      -16.59 %
+  Plus longue période sous le sommet (jours)         713
+  Mois positifs                                    55.07 %
+  Pire mois                                        -6.71 %
+  Années                                           19.58
+  Walk-forward (paramètres re-choisis chaque année) :
+  Rendement annuel                                  4.14 %
+  Volatilité                                        9.90 %
+  Sharpe                                            0.46
+  Baisse max                                      -24.59 %
+  Plus longue période sous le sommet (jours)        1465
+  Mois positifs                                    55.07 %
+  Pire mois                                        -5.29 %
+  Années                                           19.58
+  Méta-labeling ML :
+  Rendement annuel                                  6.56 %
+  Volatilité                                        9.99 %
+  Sharpe                                            0.69
+  Baisse max                                      -17.27 %
+  Plus longue période sous le sommet (jours)         750
+  Mois positifs                                    56.39 %
+  Pire mois                                        -6.65 %
+  Années                                           19.58
+  AUC moyenne hors échantillon du modèle : 0.498  (0,50 = aucune information)
+
+  Paramètres choisis par le walk-forward : 2019:LB[60] buf0.0, 2020:LB[10-40-160] buf0.1, 2021:LB[10-40-160] buf0.1, 2022:LB[10-40-160] buf0.1, 2023:LB[120] buf0.1, 2024:LB[120] buf0.1 …
